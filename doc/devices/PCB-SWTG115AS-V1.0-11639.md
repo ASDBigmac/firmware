@@ -1,6 +1,6 @@
 # Horaco ZX-SWTG015AS
 
-RTL8372-based switch (TODO: one-line description of the board).
+RTL8372-based switch (5 Copper ports, 1 SFP+).
 
 This board is documented together with the V2.0 board. See
 [PCB-SWTG115AS-V2.0](PCB-SWTG115AS-V2.0-16030.md) for the full documentation.
@@ -23,4 +23,4 @@ doc/supported_devices.md. -->
 
 ### Machine target
 
-	make MACHINE=HORACO_ZX_SWTG015AS
+make MACHINE=HORACO_ZX_SWTG015AS
