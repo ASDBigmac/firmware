@@ -16,11 +16,6 @@ PCB top:
 
 <img src="photos/PCB-SWTG115AS-V1.0-11639/top.jpg" width="600" />
 
-<!-- TODO: complete this document following the other files in
-doc/devices/ (label specifications, what works, port layout, LED
-configuration, SFP GPIO assignments, ...). Register the device in
-doc/supported_devices.md. -->
-
 ### Machine target
 
 make MACHINE=HORACO_ZX_SWTG015AS
