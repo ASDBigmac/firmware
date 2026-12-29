@@ -405,6 +405,11 @@
     "pcb": "PCB_SWTG018AS_V2_1_0_19030"
   },
   {
+    "machine": "XIKESTOR_SKS3200_8E1X_P",
+    "friendly_name": "XikeStor SKS3200-8E1X-P",
+    "pcb": "PCB_AFG_SWTG118ANS_V1_2_17459"
+  },
+  {
     "machine": "YUANLEY_YS25_0402",
     "friendly_name": "YuanLey YS25-0402",
     "pcb": "PCB_K0402W_V1_0"
